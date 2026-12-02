@@ -23,6 +23,8 @@ My research interest includes Computer Vision, 3D Point Cloud, Generalized Repre
 
 PS: If you want to have a chat, always feel free to contact me through e-mail, or Wechat: H523586895
 
+[中文主页](https://faculty.xidian.edu.cn/hepei/zh_CN/index.htm) 
+
 
 # 🔥 News
 - *2025.12*: &nbsp;🎉🎉 One papers are accepted by PR2025.
